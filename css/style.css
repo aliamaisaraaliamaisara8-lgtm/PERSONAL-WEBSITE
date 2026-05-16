@@ -1,0 +1,256 @@
+/* Body Styling */
+body {
+    background-color: rgb(238, 199, 235);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    /* Ensures the footer stays at the bottom of the page */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Horizontal Navigation Bar Styling */
+ul {
+    list-style-type: none; 
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #7e57c2; 
+}
+
+li {
+    float: left; 
+}
+
+li a {
+    display: block;
+    color: rgb(242, 242, 242);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none; 
+}
+
+/* Change background color when hovering over menu items */
+li a:hover {
+    background-color: #ad8e8e;
+}
+
+/* --- Container & Box Styling --- */
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto; /* Centers the content box on the screen */
+    flex: 1; /* Pushes the footer down */
+}
+
+/* Introduction Box Styling */
+.intro-box {
+    background-color: #ffa6ca;
+    padding: 35px;
+    border-radius: 20px;
+    justify-self: unset;
+}
+
+.intro-box h1 {
+    margin-top: 0;
+    color: #4a148c; /* Dark purple for the heading */
+}
+
+.intro-box p {
+    line-height: 1.8;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+/* Quote Box Styling */
+.quote-box {
+    
+    background-color: #be9a76;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-style: times new roman;
+    font-weight: bold;
+    text-align: justify
+    
+}
+
+.quote-box p {
+    margin: 0;
+}
+
+/* --- Footer Styling --- */
+footer {
+    padding: 20px;
+    background-color: #c46d6d;
+    color: #ba5151;
+    text-align: center; /* Centers footer text */
+}
+
+footer a {
+    text-decoration: none;
+    color: #7e57c2; /* Using theme color for links */
+    margin: 0 10px;
+}
+
+
+table {
+    width: 60%; 
+    border-collapse: collapse; /* Merges borders into single lines */
+    font-family: Arial, sans-serif;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 25px;
+    word: spacing 2.0em;;
+}
+
+/* Table Cells Styling */
+td {
+    border: 1.5px solid #3b199f; /* Solid black lines like the drawing */
+    padding: 20px;          
+    height: 50px;           /* Row height */
+    vertical-align: middle;
+}
+
+/* First Column (Labels) */
+td:first-child {
+    width: 50%;             /* Fixed width for the left side */
+    font-weight: bold;      /* Makes 'Name', 'Age' etc. stand out */
+    text-transform: capitalize;
+}
+
+/* Second Column (Input Area) */
+td:last-child {
+    width: 70%;
+}
+
+}
+
+/* Aligns the Contact Me content cleanly using Flexbox */
+.contact-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Ensures content starts from the left side */
+    gap: 10px; /* Space between the TikTok logo and the username text */
+}
+
+/* Styling for the TikTok anchor link */
+.tiktok-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none; /* Removes the default underline from the link */
+    color: #bd1111; /* Sets text color to black */
+}
+
+/* Styling for the TikTok logo image */
+.tiktok-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 8px; /* Slightly rounds the corners of the logo */
+    transition: transform 0.2s ease; /* Smooth animation effect when hovered */
+}
+
+}
+
+/* Styling to make the TikTok & Instagram logos larger */
+.tiktok-logo {
+    width: 65px;                    /* Increased size */
+    height: 65px;                   /* Increased size */
+    object-fit: cover;
+    border-radius: 12px;            /* Smooth rounded corners */
+    transition: transform 0.2s;     /* Smooth hover effect */
+}
+
+.tiktok-logo {
+    width: 55px; 
+    height: 55px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Container to keep images side-by-side and aligned at the top */
+.image-row {
+    display: flex;            /* Enables side-by-side layout */
+    align-items: flex-start;  /* Forces images to align to the top */
+    gap: 20px;               /* Adds space between the images */
+    margin-top: 20px;        /* Adds space from the text above */
+}
+
+/* Reusable class for rounded corners */
+.rounded-img {
+    border-radius: 10px;
+    height: auto;             /* Keeps the image proportional */
+}
+
+.video-container {
+    text-align: center; /* Centers the video on the page */
+    padding: 30px 0;    /* Adds space above and below the video */
+}
+
+.enlarged-video {
+    display: inline-block;
+    width: 750px;       /* You can adjust this size */
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Adds a nice shadow since it's on a colored background */
+}
+
+/* Adjust the video inside this specific box */
+.experience-box .enlarged-video {
+    width: 40%;         /* Makes the video fit the new box width */
+    max-width: 700px;    /* Ensures the video doesn't get too huge */
+    display: block;
+    margin: 20px auto 0 auto;
+    border-radius: 12px;
+}
+
+p {
+    text-align: justify;    /* Stretches the text to fill the full width */
+    line-height: 1.8;       /* Adds vertical space between lines of text */
+    margin-bottom: 30px;    /* Adds space between the text and the video below it */
+    padding: 0 20px;        /* Optional: adds a little space on the left and right sides */
+    font-size: 1.1rem;      /* Optional: makes the text slightly easier to read */
+}
+
+.content-wrapper {
+    max-width: 800px;    /* Limits the width of the text */
+    margin: 0 auto;      /* Centers the container on the screen */
+    padding: 20px;       /* Adds some space on the sides for mobile users */
+}
+
+.content-wrapper p {
+    text-align: justify; /* Keeps your previous justify setting */
+    line-height: 1.8;    /* Keeps your previous spacing */
+    font-size: 1.1rem;
+}
+
+<margin-top="20 px"></margin-top>
+
+.intro-box {
+    max-width: 30px;      /* Limits the width of the text */
+    margin: 0 auto;        /* Centers the container on the page */
+    padding: 5px;         /* Adds space around the text */
+    line-height: 1.8;      /* Improves readability with better line spacing */
+    text-align: justify;   /* Aligns text evenly on both sides */
+}
+
+.experience-box{
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #dedb99;
+    padding: 25px;
+    border-radius: 15px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+
+
+
